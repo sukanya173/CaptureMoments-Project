@@ -1,7 +1,14 @@
+
 node_modules/
 dist/
 __pycache__/
 *.pyc
 .venv/
+
+# Environment files
 .env
+.env.*
+!.env.example
+
+# System files
 .DS_Store
